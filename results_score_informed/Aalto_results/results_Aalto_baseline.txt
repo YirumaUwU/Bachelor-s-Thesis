@@ -1,0 +1,102 @@
+bruckner
+Violin          ==> SDR:   5.049  SIR:   7.032  ISR:  10.890  SAR:   7.098  
+Viola           ==> SDR:  -1.162  SIR:  -9.132  ISR:   2.111  SAR:   1.625  
+Cello           ==> SDR:  -1.059  SIR:  -3.503  ISR:   5.002  SAR:   2.624  
+Bass            ==> SDR:   2.532  SIR:  13.508  ISR:   3.500  SAR:   3.199  
+Flute           ==> SDR:  -0.001  SIR:  -8.709  ISR:   0.016  SAR:  -4.086  
+Clarinet        ==> SDR:   0.000  SIR:  -5.557  ISR:   0.011  SAR:  -6.769  
+Oboe            ==> SDR:   0.127  SIR:  10.970  ISR:   0.802  SAR:  -0.827  
+Bassoon         ==> SDR:   0.004  SIR:  -0.284  ISR:   0.014  SAR:  -9.195  
+Horn            ==> SDR:   0.001  SIR:   3.030  ISR:   0.010  SAR:  -4.482  
+Trumpet         ==> SDR:  -0.000  SIR: -15.543  ISR:   0.063  SAR:   0.000  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.079  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.005  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.033  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+
+beethoven
+Violin          ==> SDR:   1.482  SIR:   4.425  ISR:   4.650  SAR:   0.216  
+Viola           ==> SDR:   0.052  SIR:  -6.608  ISR:   1.514  SAR:  -0.010  
+Cello           ==> SDR:  -0.464  SIR:  -3.277  ISR:   6.863  SAR:   1.078  
+Bass            ==> SDR:   2.569  SIR:   8.827  ISR:   4.641  SAR:   1.087  
+Flute           ==> SDR:   0.225  SIR:  -2.300  ISR:   2.177  SAR:   0.080  
+Clarinet        ==> SDR:   0.004  SIR:  -5.482  ISR:   0.023  SAR:  -2.862  
+Oboe            ==> SDR:   0.185  SIR:   8.486  ISR:   0.514  SAR:  -0.766  
+Bassoon         ==> SDR:   0.001  SIR:  12.978  ISR:   0.131  SAR:  -0.350  
+Horn            ==> SDR:   0.000  SIR:   6.625  ISR:   0.069  SAR:  -0.023  
+Trumpet         ==> SDR:   0.000  SIR: -23.995  ISR:   0.005  SAR:   0.000  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.000  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.001  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.943  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.001  
+
+mozart
+Violin          ==> SDR:   3.349  SIR:   8.153  ISR:   6.402  SAR:   3.022  
+Viola           ==> SDR:   0.728  SIR:   1.395  ISR:   1.588  SAR:  -0.845  
+Cello           ==> SDR:   0.442  SIR:  -0.906  ISR:   4.672  SAR:   2.377  
+Bass            ==> SDR:   2.848  SIR:  18.001  ISR:   3.321  SAR:   2.385  
+Flute           ==> SDR:   0.007  SIR:  13.764  ISR:   0.880  SAR:  -0.009  
+Clarinet        ==> SDR:   0.000  SIR:   9.759  ISR:   0.020  SAR:  -0.528  
+Oboe            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -3.965  
+Bassoon         ==> SDR:   0.000  SIR:  15.296  ISR:   0.010  SAR:  -1.388  
+Horn            ==> SDR:   0.000  SIR:  -1.479  ISR:   0.076  SAR:  -0.193  
+Trumpet         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.023  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.000  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.036  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.719  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+
+mahler
+Violin          ==> SDR:   1.029  SIR:   1.574  ISR:   9.310  SAR:   3.468  
+Viola           ==> SDR:  -0.144  SIR: -14.480  ISR:   0.157  SAR:  -4.198  
+Cello           ==> SDR:  -1.393  SIR:  -8.190  ISR:   2.233  SAR:  -0.045  
+Bass            ==> SDR:   3.137  SIR:  12.072  ISR:   4.870  SAR:   0.322  
+Flute           ==> SDR:  -0.005  SIR:  -8.422  ISR:   0.027  SAR:  -4.833  
+Clarinet        ==> SDR:   0.000  SIR:  -6.590  ISR:   0.007  SAR:  -5.075  
+Oboe            ==> SDR:   0.023  SIR:   2.147  ISR:   0.100  SAR:  -3.712  
+Bassoon         ==> SDR:   0.004  SIR:   7.010  ISR:   0.080  SAR:  -2.862  
+Horn            ==> SDR:   0.001  SIR:  -0.422  ISR:   0.030  SAR:  -2.973  
+Trumpet         ==> SDR:   0.000  SIR:   1.410  ISR:   0.150  SAR:  -0.000  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.000  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.001  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -6.013  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.000  
+
+Aggrated Scores (median over frames, median over tracks)
+Violin          ==> SDR:   2.416  SIR:   5.728  ISR:   7.856  SAR:   3.245  
+Viola           ==> SDR:  -0.046  SIR:  -7.870  ISR:   1.551  SAR:  -0.428  
+Cello           ==> SDR:  -0.762  SIR:  -3.390  ISR:   4.837  SAR:   1.728  
+Bass            ==> SDR:   2.708  SIR:  12.790  ISR:   4.070  SAR:   1.736  
+Flute           ==> SDR:   0.003  SIR:  -5.361  ISR:   0.454  SAR:  -2.047  
+Clarinet        ==> SDR:   0.000  SIR:  -5.519  ISR:   0.016  SAR:  -3.969  
+Oboe            ==> SDR:   0.127  SIR:   8.486  ISR:   0.514  SAR:  -2.270  
+Bassoon         ==> SDR:   0.002  SIR:   9.994  ISR:   0.047  SAR:  -2.125  
+Horn            ==> SDR:   0.001  SIR:   1.304  ISR:   0.050  SAR:  -1.583  
+Trumpet         ==> SDR:   0.000  SIR: -15.543  ISR:   0.063  SAR:  -0.000  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:   0.000  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.018  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.001  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.831  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -0.000  
+
+Aggrated Scores (mean over frames, median over tracks)
+Violin          ==> SDR:   2.726  SIR:   5.586  ISR:   8.031  SAR:   3.533  
+Viola           ==> SDR:  -0.352  SIR:  -7.571  ISR:   1.659  SAR:  -1.041  
+Cello           ==> SDR:  -1.222  SIR:  -3.593  ISR:   5.200  SAR:   1.689  
+Bass            ==> SDR:   3.152  SIR:  12.419  ISR:   4.057  SAR:   1.675  
+Flute           ==> SDR:   0.257  SIR:  -4.607  ISR:   0.652  SAR:  -3.029  
+Clarinet        ==> SDR:   0.018  SIR:  -5.176  ISR:   0.022  SAR:  -6.182  
+Oboe            ==> SDR:   0.766  SIR:   9.177  ISR:   0.785  SAR:  -4.235  
+Bassoon         ==> SDR:   0.029  SIR:   9.605  ISR:   0.049  SAR:  -5.714  
+Horn            ==> SDR:   0.021  SIR:   1.063  ISR:   0.078  SAR:  -3.399  
+Trumpet         ==> SDR:  -0.056  SIR: -16.088  ISR:   0.073  SAR:  -1.993  
+Trombone        ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -1.181  
+Tuba            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -1.631  
+Harp            ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -4.272  
+Timpani         ==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -2.554  
+untunedpercussion==> SDR:     nan  SIR:     nan  ISR:     nan  SAR:  -4.720  
+

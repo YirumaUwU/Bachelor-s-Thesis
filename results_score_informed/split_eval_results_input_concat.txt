@@ -1,0 +1,80 @@
+exp/eval_baseline_input_concat/EvaluateResults_SynthSOD_test
+Ensemble results:
+Instrument | Separated SDR
+Violin               | 8.6138
+Viola                | 6.5817
+Cello                | 10.0644
+Bass                 | 7.3666
+Flute                | 4.1309
+Clarinet             | 4.9786
+Oboe                 | 10.1445
+Bassoon              | 7.1610
+Horn                 | 4.6372
+Trumpet              | 9.0072
+Trombone             | 9.0533
+Tuba                 | 7.8533
+Harp                 | 3.4040
+Timpani              | 0.8182
+untunedpercussion    | nan
+
+
+Orchestra results:
+Instrument | Separated SDR
+Violin               | 3.9083
+Viola                | 2.6040
+Cello                | 4.2445
+Bass                 | 8.0384
+Flute                | 3.5002
+Clarinet             | 2.6369
+Oboe                 | 5.5159
+Bassoon              | 1.7877
+Horn                 | 2.9835
+Trumpet              | 3.1868
+Trombone             | -0.0205
+Tuba                 | nan
+Harp                 | 0.6977
+Timpani              | 1.1174
+untunedpercussion    | -2.5206
+
+------
+
+exp/eval_perm_input_concat/EvaluateResults_SynthSOD_test
+Ensemble results:
+Instrument | Separated SDR
+Violin               | 8.8186
+Viola                | 6.3437
+Cello                | 10.2583
+Bass                 | 6.7108
+Flute                | 2.2301
+Clarinet             | 1.9553
+Oboe                 | 6.3650
+Bassoon              | 4.9015
+Horn                 | 3.6001
+Trumpet              | 8.3975
+Trombone             | 7.8739
+Tuba                 | 6.9269
+Harp                 | 1.8973
+Timpani              | 1.4325
+untunedpercussion    | nan
+
+
+Orchestra results:
+Instrument | Separated SDR
+Violin               | 3.8707
+Viola                | 2.6547
+Cello                | 4.1585
+Bass                 | 8.1289
+Flute                | 2.1284
+Clarinet             | 1.4363
+Oboe                 | 2.3994
+Bassoon              | 1.5352
+Horn                 | 2.3673
+Trumpet              | 3.0503
+Trombone             | 0.0633
+Tuba                 | nan
+Harp                 | -3.4766
+Timpani              | 3.0457
+untunedpercussion    | 3.4933
+
+------
+
